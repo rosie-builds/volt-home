@@ -20,7 +20,7 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stro
 .bot{position:absolute;left:18px;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:30;box-shadow:0 8px 20px rgba(0,0,0,.22)}
 .bot svg{width:26px;height:26px}
 .sec-h{display:flex;align-items:center;justify-content:space-between;padding:0 18px}
-.sec-h h3{font-size:16.5px;font-weight:800;letter-spacing:-.2px}
+.sec-h h3{font-size:16.5px;font-weight:700;letter-spacing:-.2px}
 .sec-h a{font-size:12px;font-weight:700;text-decoration:none;opacity:.75}
 .chip{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:11px;font-size:12.5px;font-weight:700;white-space:nowrap}
 .pcard{border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
@@ -30,14 +30,14 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stro
 .pcard .br{font-size:10px;font-weight:700;opacity:.5;letter-spacing:.4px}
 .pcard .nm{font-size:12.5px;font-weight:700;line-height:1.35;height:34px;overflow:hidden}
 .pcard .pr{display:flex;align-items:baseline;gap:5px;margin-top:2px}
-.pcard .pr b{font-size:14px;font-weight:800}
+.pcard .pr b{font-size:14px;font-weight:700}
 .pcard .pr s{font-size:10.5px;opacity:.45;font-weight:600}
 .pcard .rt{display:flex;align-items:center;gap:3px;font-size:10.5px;font-weight:700;opacity:.7}
 .pcard .rt svg{width:11px;height:11px;stroke-width:2}
-.badge{position:absolute;top:8px;right:8px;font-size:10px;font-weight:800;padding:3px 7px;border-radius:7px}
+.badge{position:absolute;top:8px;right:8px;font-size:10px;font-weight:700;padding:3px 7px;border-radius:7px}
 .addbtn{position:absolute;bottom:8px;left:8px;width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center}
 .addbtn svg{width:16px;height:16px;stroke-width:2.4}
 .pill{font-size:11px;font-weight:700;padding:5px 10px;border-radius:20px}
 .row{display:flex;align-items:center}
-.cta{height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:800}
+.cta{height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:700}
 .tabbar-wrap{position:absolute;left:0;right:0;bottom:0;z-index:20}

@@ -76,7 +76,15 @@ body{background:#b9c1ca}
 .co-tot{display:flex;align-items:center;justify-content:space-between;padding:9px 18px 0;margin-bottom:2px;font-size:12px;font-weight:700}
 .co-tot b{font-size:18px;font-weight:900;color:var(--pri)}
 .co-tot b small{font-size:11px;font-weight:700;opacity:.6}
-</style></head><body>
+</style><style data-fluid>
+/* عرض كامل على كل الأجهزة — من غير إطار فون */
+html, body { width:100% !important; max-width:100% !important; height:auto !important;
+  min-height:100% !important; overflow-x:hidden !important; overflow-y:auto !important;
+  position:static !important; margin:0 !important; }
+.screen, .scr, .phone { width:100% !important; max-width:100% !important; height:auto !important;
+  min-height:100vh !important; position:relative !important; inset:auto !important;
+  overflow:visible !important; margin:0 !important; border-radius:0 !important; }
+</style><style data-fluid>@media(min-width:760px){.sb{display:none!important}.grid2,.grid2b,.g2{grid-template-columns:repeat(auto-fit,minmax(220px,300px))!important;justify-content:center!important}.cats{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(96px,120px))!important;justify-content:center!important;overflow:visible!important;gap:14px!important}}</style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a2 2 0 0 1-2 2h-4v-6H9v6H5a2 2 0 0 1-2-2z"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
@@ -165,10 +173,8 @@ body{background:#b9c1ca}
   </div>
   <div class="cartbar"><div class="cta" style="background:#0F3357;color:#fff">تأكيد الطلب</div><div class="n">بالضغط على تأكيد أنت موافق على شروط الضمان والاستبدال</div></div>
 </div>
-<!-- site-links -->
-<div style="position:fixed;bottom:12px;left:12px;z-index:2147483000;display:flex;gap:8px;direction:rtl">
-  <a href="screens.html" style="display:inline-flex;align-items:center;gap:6px;padding:10px 15px;border-radius:999px;background:rgba(17,24,39,.92);color:#fff;font:700 13px/1 'Cairo','El Messiri',system-ui,'Segoe UI',Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28);direction:rtl">كل الشاشات</a>
-  <a href="admin-volt.html" style="display:inline-flex;align-items:center;gap:6px;padding:10px 15px;border-radius:999px;background:rgba(17,24,39,.92);color:#fff;font:700 13px/1 'Cairo','El Messiri',system-ui,'Segoe UI',Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28);direction:rtl">لوحة التحكم ↗</a>
-</div>
-<!-- /site-links -->
+<footer data-foot style="padding:18px 16px 24px;text-align:center;font-family:'El Messiri',system-ui,'Segoe UI',Tahoma,sans-serif">
+  <a href="screens.html" style="display:inline-flex;align-items:center;gap:7px;padding:11px 20px;border-radius:999px;background:#fff;color:#111;text-decoration:none;font-size:13px;font-weight:700;border:1px solid rgba(0,0,0,.14);margin-inline-end:8px">كل الشاشات</a>
+  <a href="admin-volt.html" style="display:inline-flex;align-items:center;gap:7px;padding:11px 20px;border-radius:999px;background:#0C1B2B;color:#fff;text-decoration:none;font-size:13px;font-weight:700;box-shadow:0 6px 16px rgba(0,0,0,.16)">لوحة التحكم ↗</a>
+</footer>
 </body></html>

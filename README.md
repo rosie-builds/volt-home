@@ -23,8 +23,10 @@ HTML + CSS ثابت (من غير build) — ده سورس التصميم الم�
 
 ## ملفات التصميم
 
-تصميم واجهات (mockup) ثابت بـ HTML و CSS، عربي RTL، خطوط عربية محلية (Cairo / Tajawal / El Messiri)،
+تصميم واجهات (mockup) ثابت بـ HTML و CSS، عربي RTL، خط عربي محلي واحد: **El Messiri** (مستضاف جوه المشروع، مش CDN)،
 من غير أي build أو مكتبات خارجية. افتح أي ملف `.html` في المتصفح وبيشتغل زي ما هو.
+
+الخط: **El Messiri** لكل النصوص العربية (عناوين ونصوص، أوزان 400–700)، متحمّل محليًا من `fonts/` عبر `@font-face` — مفيش Google Fonts ولا CDN.
 
 الهوية: كحلي #101E33 + برتقالي #FF6A1A
 
@@ -45,7 +47,7 @@ HTML + CSS ثابت (من غير build) — ده سورس التصميم الم�
 - `data_admin.py` / `data_admin2.py` — بيانات المتجر التجريبية المستخدمة في الداشبورد.
 - `render.sh` / `render-desk.sh` — سكربتات تصوير الشاشات بـ Chrome headless (موبايل / ديسكتوب).
 - `img/` — صور المنتجات (Pexels، ترخيص مجاني).
-- `fonts/` — الخطوط العربية محليًا.
+- `fonts/` — خط El Messiri محليًا (`messiri-arabic.woff2` + `messiri-latin.woff2`) مع `local.css`.
 - `screenshots/` — صور الشاشات النهائية PNG.
 
 ### طريقة التصوير

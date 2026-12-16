@@ -1,6 +1,6 @@
 @import url('fonts/local.css?v=3');
 *{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-body{background:#cfd4da;font-family:'Cairo',sans-serif}
+body{background:#cfd4da;font-family:'El Messiri','Cairo',sans-serif}
 .dash{width:1440px;height:900px;display:flex;direction:rtl;overflow:hidden;background:var(--a-bg);color:var(--a-ink);position:relative}
 svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
 

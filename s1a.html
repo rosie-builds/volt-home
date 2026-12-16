@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css?v=3">
+<style>
+:root{--ink:#0C1B2B;--pri:#0F3357;--acc:#F5A524;--soft:#F2F5F9;--line:#E7ECF2}
+body{background:#b9c1ca}
+.screen{background:#fff;color:var(--ink)}
+.hd{padding:6px 18px 10px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:9px}
+.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,#123E68,#0B2540);display:flex;align-items:center;justify-content:center;color:#F5A524}
+.logo svg{width:20px;height:20px;stroke-width:2.2}
+.brand h1{font-size:18px;font-weight:900;letter-spacing:-.4px;line-height:1}
+.brand p{font-size:9.5px;font-weight:600;opacity:.5;margin-top:3px;letter-spacing:.3px}
+.hd .acts{display:flex;gap:9px;align-items:center}
+.ico-btn{width:38px;height:38px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;position:relative}
+.ico-btn .dot{position:absolute;top:-3px;left:-3px;min-width:16px;height:16px;border-radius:8px;background:#E5484D;color:#fff;font-size:9.5px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;padding:0 3px}
+.search{margin:0 18px 12px;height:46px;border-radius:14px;background:var(--soft);display:flex;align-items:center;gap:9px;padding:0 13px;font-size:12.5px;font-weight:600;color:#7A8794}
+.search svg{width:18px;height:18px;color:var(--pri);stroke-width:2.1}
+.search .fl{margin-inline-start:auto;display:flex;align-items:center;gap:5px;color:var(--pri);font-weight:800;font-size:11.5px;border-inline-start:1px solid #DCE3EB;padding-inline-start:10px}
+.hero{margin:0 18px 10px;height:158px;border-radius:20px;overflow:hidden;position:relative;background:#123E68}
+.hero img{width:100%;height:100%;object-fit:cover;opacity:.95}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,28,48,.94) 0%,rgba(9,28,48,.72) 46%,rgba(9,28,48,.05) 100%)}
+.hero .txt{position:absolute;inset:0;padding:14px 18px;display:flex;flex-direction:column;justify-content:center;gap:5px;color:#fff}
+.hero .k{font-size:10.5px;font-weight:800;color:#F5A524;letter-spacing:.6px}
+.hero h2{font-size:18.5px;font-weight:900;line-height:1.25;letter-spacing:-.4px;max-width:200px}
+.hero p{font-size:11px;font-weight:600;opacity:.82;max-width:190px;line-height:1.5}
+.hero .b{margin-top:4px;align-self:flex-start;height:32px;padding:0 15px;border-radius:10px;background:#F5A524;color:#0C1B2B;font-size:11.5px;font-weight:900;display:flex;align-items:center;gap:6px}
+.cats{display:flex;gap:8px;padding:0 18px 10px;overflow:hidden}
+.cat{display:flex;flex-direction:column;align-items:center;gap:6px;width:52px;flex:0 0 52px}
+.cat .im{width:52px;height:52px;border-radius:17px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.cat .im img{width:100%;height:100%;object-fit:cover}
+.cat span{font-size:10px;font-weight:700;opacity:.8;text-align:center;line-height:1.2}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;padding:9px 18px 26px}
+.grid2 .pcard{background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(15,51,87,.06)}
+.grid2 .badge{background:#E5484D;color:#fff}
+.grid2 .addbtn{background:var(--pri);color:#fff}
+.grid2 .pr b{color:var(--pri)}
+.grid2 .rt{color:#B8860B}
+.grid2 .rt svg{fill:#F5A524;stroke:none}
+.serv{display:flex;gap:6px;margin:0 18px 12px;padding:9px 10px;border-radius:13px;background:var(--soft);border:1px solid var(--line)}
+.serv div{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;font-size:9px;font-weight:700;line-height:1.2;opacity:.85;white-space:nowrap}
+.serv svg{width:15px;height:15px;color:var(--pri);flex:0 0 15px}
+.tabbar{background:#fff;border-top:1px solid var(--line);color:var(--ink)}
+.tabbar .t.on{color:var(--pri)}
+.wa{background:#25D366}
+/* shop */
+.shop-hd{display:flex;align-items:center;justify-content:space-between;padding:2px 18px 8px}
+.shop-hd h2{font-size:20px;font-weight:900;letter-spacing:-.4px}
+.shop-hd span{font-size:11px;font-weight:600;opacity:.5}
+.fbar{display:flex;gap:8px;padding:0 18px 9px;overflow:hidden}
+.fbar .chip{background:#fff;border:1px solid var(--line);color:var(--ink);height:36px}
+.fbar .chip.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.fbar .chip svg{width:14px;height:14px;stroke-width:2.2}
+.pricebox{margin:0 18px 10px;padding:10px 13px;border-radius:16px;background:var(--soft);border:1px solid var(--line)}
+.pricebox .r{display:flex;justify-content:space-between;font-size:11px;font-weight:700;margin-bottom:9px}
+.pricebox .r b{font-size:12px;color:var(--pri)}
+.track{height:4px;border-radius:4px;background:#D7DFE8;position:relative}
+.track .fill{position:absolute;right:38px;left:26px;top:0;bottom:0;background:var(--pri);border-radius:4px}
+.track .h{position:absolute;top:-6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--pri);box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.res{display:flex;justify-content:space-between;align-items:center;padding:0 18px 6px;font-size:11.5px;font-weight:700;opacity:.7}
+.res .s{display:flex;align-items:center;gap:5px;color:var(--pri);opacity:1}
+.grid2b{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 18px}
+.grid2b .pcard{background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px rgba(15,51,87,.06)}
+.grid2b .pcard{height:186px}
+.grid2b .ph{height:88px;flex:0 0 88px}
+.grid2b .bd{padding:6px 8px;gap:1px}
+.grid2b .nm{font-size:11px;height:28px}
+.grid2b .pr b{font-size:13px}
+.grid2b .rt{font-size:10px}
+.grid2b .badge{font-size:9px;padding:2px 6px}
+.grid2b .badge{background:#0F9D58;color:#fff}
+.grid2b .addbtn{background:var(--pri);color:#fff}
+.grid2b .pr b{color:var(--pri)}
+.grid2b .rt{color:#B8860B}.grid2b .rt svg{fill:#F5A524;stroke:none}
+/* product */
+.pgal{position:relative;height:286px;background:#fff;margin:0 0 0}
+.pgal img{width:100%;height:100%;object-fit:contain;display:block;background:#F1F4F8}
+.pgal .top{position:absolute;top:12px;left:14px;right:14px;display:flex;justify-content:space-between}
+.pgal .ib{width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.pgal .wbadge{position:absolute;bottom:12px;right:14px;background:rgba(12,27,43,.9);color:#fff;font-size:11px;font-weight:800;padding:7px 11px;border-radius:10px;display:flex;align-items:center;gap:6px}
+.pgal .wbadge svg{width:14px;height:14px;color:#F5A524}
+.pinfo{padding:14px 18px 0}
+.pinfo .br{font-size:11px;font-weight:800;color:#5A6B7C;letter-spacing:.5px}
+.pinfo h2{font-size:18.5px;font-weight:900;line-height:1.35;margin:5px 0 8px;letter-spacing:-.3px}
+.pinfo .meta{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;opacity:.7}
+.pinfo .meta .st{display:flex;align-items:center;gap:4px;color:#B8860B;opacity:1}
+.pinfo .meta .st svg{width:12px;height:12px;fill:#F5A524;stroke:none}
+.pinfo .price{display:flex;align-items:baseline;gap:9px;margin:11px 0 3px}
+.pinfo .price b{font-size:26px;font-weight:900;color:var(--pri);letter-spacing:-.6px}
+.pinfo .price s{font-size:13px;opacity:.45;font-weight:700}
+.pinfo .price .off{font-size:10.5px;font-weight:900;color:#fff;background:#E5484D;padding:3px 7px;border-radius:7px}
+.specs{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.specs .s{font-size:11px;font-weight:700;background:var(--soft);border:1px solid var(--line);color:#3C4C5C;padding:7px 11px;border-radius:10px}
+.opt{margin:13px 18px 0;border:1px solid var(--line);border-radius:14px;padding:12px 13px;display:flex;align-items:center;gap:11px;background:#fff}
+.opt .chk{width:22px;height:22px;border-radius:7px;background:var(--pri);color:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 22px}
+.opt .chk svg{width:14px;height:14px;stroke-width:3}
+.opt .tx{flex:1}
+.opt .tx b{font-size:12.5px;font-weight:800;display:block}
+.opt .tx span{font-size:10.5px;font-weight:600;opacity:.55}
+.opt .pp{font-size:12.5px;font-weight:900;color:var(--pri)}
+.dlv{margin:11px 18px 0;display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;color:#1B7F4B;background:#EDF9F1;border:1px solid #CFEEDB;border-radius:12px;padding:10px 12px}
+.dlv svg{width:17px;height:17px}
+.pbar{position:absolute;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 18px 22px;display:flex;gap:10px;box-shadow:0 -8px 24px rgba(12,27,43,.06)}
+.pbar .sec{width:52px;height:52px;border-radius:15px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--pri)}
+.pbar .main{flex:1;background:var(--pri);color:#fff}
+.pbar .buy{flex:1;background:var(--acc);color:var(--ink)}
+.grid2 .pcard{height:202px}
+.grid2 .ph{height:96px;flex:0 0 96px}
+.grid2 .nm{font-size:12px;height:32px}
+.grid2 .bd{padding:7px 9px;gap:1px}
+
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a2 2 0 0 1-2 2h-4v-6H9v6H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h13v13H1z"/><path d="M14 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1-1.9-.6-3.5-2.1-4.6-3.8-.5-.8-.9-1.7-.8-2.4 0-.5.3-1.1.7-1.4.2-.2.4-.2.6-.2h.4c.2 0 .3.1.5.5l.6 1.4c.1.2 0 .4-.1.5l-.4.5c-.1.2-.2.3 0 .6.5.9 1.3 1.6 2.2 2.1.3.1.4.1.6-.1l.6-.7c.2-.2.3-.2.5-.1l1.5.7c.2.1.3.2.3.3 0 .2 0 .9-.2 1.5z"/></symbol>
+<symbol id="i-loc" viewBox="0 0 24 24"><path d="M12 22s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="11" r="2.5"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-chev2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-cmp" viewBox="0 0 24 24"><path d="M8 3v18M8 3 5 6M8 3l3 3M16 21V3M16 21l-3-3M16 21l3-3"/></symbol>
+<symbol id="i-sort" viewBox="0 0 24 24"><path d="M3 6h18M6 12h12M10 18h4"/></symbol>
+</defs></svg>
+
+<!-- 1 HOME -->
+<div class="screen">
+  <div class="sb"><span>9:41</span><span class="ic"><span class="bar"><i></i><i></i><i></i><i></i></span><span style="font-size:10.5px;font-weight:800">5G</span><span class="batt"></span></span></div>
+  <div class="content">
+    <div class="hd">
+      <div class="brand"><div class="logo"><svg class="i"><use href="#i-bolt"/></svg></div>
+        <div><h1>فولت هوم</h1><p>أجهزة كهربائية · توصيل وتركيب</p></div></div>
+      <div class="acts"><div class="ico-btn"><svg class="i"><use href="#i-loc"/></svg></div>
+        <div class="ico-btn"><svg class="i"><use href="#i-cart"/></svg><span class="dot">3</span></div></div>
+    </div>
+    <div class="search"><svg class="i"><use href="#i-search"/></svg><span>ابحث عن غسالة، شاشة، ثلاجة...</span><span class="fl"><svg class="i" style="width:15px;height:15px"><use href="#i-filter"/></svg>فلتر</span></div>
+    <div class="hero"><img src="img/acA1.jpg"><div class="ov"></div><div class="txt">
+      <span class="k">عروض الأسبوع · خصم 15%</span><h2>تكييفات سبليت<br>بتركيب مجاني</h2>
+      <p>ضمان 5 سنين وتقسيط لحد 12 شهر</p>
+      <span class="b">تسوق العروض <svg class="i" style="width:14px;height:14px;stroke-width:2.6"><use href="#i-chev"/></svg></span></div></div>
+    <div class="serv"><div><svg class="i"><use href="#i-truck"/></svg>توصيل مجاني فوق 5,000</div>
+      <div><svg class="i"><use href="#i-wrench"/></svg>تركيب في نفس اليوم</div>
+      <div><svg class="i"><use href="#i-shield"/></svg>ضمان أصلي</div></div>
+    <div class="cats">
+      <div class="cat"><div class="im"><img src="img/fan2.jpg"></div><span>مراوح</span></div>
+      <div class="cat"><div class="im"><img src="img/washA1.jpg"></div><span>غسالات</span></div>
+      <div class="cat"><div class="im"><img src="img/tv1.jpg"></div><span>شاشات</span></div>
+      <div class="cat"><div class="im"><img src="img/fridge1.jpg"></div><span>ثلاجات</span></div>
+      <div class="cat"><div class="im"><img src="img/blender2.jpg"></div><span>خلاطات</span></div>
+      <div class="cat"><div class="im"><img src="img/microwave2.jpg"></div><span>ميكروويف</span></div>
+    </div>
+    <div class="sec-h"><h3>الأكثر مبيعًا</h3><a>الكل</a></div>
+    <div class="grid2">
+      <div class="pcard"><div class="ph"><img src="img/fridge1.jpg"><span class="badge">وفّر 2,000</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">توشيبا</span><span class="nm">ثلاجة 18 قدم نوفروست انفرتر</span>
+          <span class="pr"><b>24,999</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span><s>26,999</s></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.8 · 132</span></div></div>
+      <div class="pcard"><div class="ph"><img src="img/washA1.jpg"><span class="badge">-18%</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">LG</span><span class="nm">غسالة أوتوماتيك 9 كيلو انفرتر</span>
+          <span class="pr"><b>18,450</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span><s>22,500</s></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.7 · 98</span></div></div>
+    </div>
+  </div>
+  <div class="tabbar"><div class="t on"><svg class="i"><use href="#i-home"/></svg>الرئيسية</div>
+    <div class="t"><svg class="i"><use href="#i-grid"/></svg>المتجر</div>
+    <div class="t"><svg class="i"><use href="#i-cmp"/></svg>المقارنة</div>
+    <div class="t"><svg class="i"><use href="#i-cart"/></svg>السلة</div>
+    <div class="t"><svg class="i"><use href="#i-user"/></svg>حسابي</div></div>
+  <div class="wa"><svg><use href="#i-wa"/></svg></div>
+</div>
+
+<!-- 2 SHOP -->
+<div class="screen">
+  <div class="sb"><span>9:41</span><span class="ic"><span class="bar"><i></i><i></i><i></i><i></i></span><span style="font-size:10.5px;font-weight:800">5G</span><span class="batt"></span></span></div>
+  <div class="content">
+    <div class="shop-hd"><div><h2>المتجر</h2><span>42 منتج في 6 أقسام</span></div>
+      <div class="ico-btn"><svg class="i"><use href="#i-cart"/></svg><span class="dot">3</span></div></div>
+    <div class="search" style="margin-bottom:10px"><svg class="i"><use href="#i-search"/></svg><span>ابحث بالماركة أو الموديل</span></div>
+    <div class="fbar"><span class="chip on">الكل</span><span class="chip">مراوح</span><span class="chip">غسالات</span><span class="chip">شاشات</span><span class="chip">ثلاجات</span></div>
+    <div class="fbar" style="padding-bottom:12px"><span class="chip">توشيبا <svg class="i"><use href="#i-chev"/></svg></span><span class="chip">LG <svg class="i"><use href="#i-chev"/></svg></span><span class="chip">سامسونج <svg class="i"><use href="#i-chev"/></svg></span><span class="chip">شارب</span></div>
+    <div class="pricebox"><div class="r"><span>السعر</span><b>من <span dir="ltr">3,000</span> إلى <span dir="ltr">25,000</span> ج.م</b></div>
+      <div class="track"><span class="fill"></span><span class="h" style="right:32px"></span><span class="h" style="left:20px"></span></div></div>
+    <div class="res"><span>32 منتج مطابق</span><span class="s"><svg class="i" style="width:15px;height:15px"><use href="#i-sort"/></svg>الأحدث</span></div>
+    <div class="grid2b">
+      <div class="pcard"><div class="ph"><img src="img/fridge1.jpg"><span class="badge">متوفر</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">توشيبا</span><span class="nm">ثلاجة 18 قدم نوفروست انفرتر</span>
+          <span class="pr"><b>24,999</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span><s>26,999</s></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.8 · 132</span></div></div>
+      <div class="pcard"><div class="ph"><img src="img/washA1.jpg"><span class="badge">متوفر</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">LG</span><span class="nm">غسالة أوتوماتيك 9 كيلو</span>
+          <span class="pr"><b>18,450</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span><s>22,500</s></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.7 · 98</span></div></div>
+      <div class="pcard"><div class="ph"><img src="img/tv1.jpg"><span class="badge">متوفر</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">سامسونج</span><span class="nm">شاشة سمارت 55 بوصة 4K</span>
+          <span class="pr"><b>16,900</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.6 · 210</span></div></div>
+      <div class="pcard"><div class="ph"><img src="img/acA1.jpg"><span class="badge">تركيب مجاني</span><span class="addbtn"><svg class="i"><use href="#i-plus"/></svg></span></div>
+        <div class="bd"><span class="br">شارب</span><span class="nm">تكييف سبليت 1.5 حصان بلازما</span>
+          <span class="pr"><b>21,300</b><span style="font-size:10px;font-weight:700;opacity:.6">ج.م</span><s>24,000</s></span>
+          <span class="rt"><svg class="i"><use href="#i-star"/></svg>4.5 · 76</span></div></div>
+    </div>
+  </div>
+  <div class="tabbar"><div class="t"><svg class="i"><use href="#i-home"/></svg>الرئيسية</div>
+    <div class="t on"><svg class="i"><use href="#i-grid"/></svg>المتجر</div>
+    <div class="t"><svg class="i"><use href="#i-cmp"/></svg>المقارنة</div>
+    <div class="t"><svg class="i"><use href="#i-cart"/></svg>السلة</div>
+    <div class="t"><svg class="i"><use href="#i-user"/></svg>حسابي</div></div>
+  <div class="wa"><svg><use href="#i-wa"/></svg></div>
+</div>
+
+<!-- 3 PRODUCT -->
+<div class="screen">
+  <div class="sb"><span>9:41</span><span class="ic"><span class="bar"><i></i><i></i><i></i><i></i></span><span style="font-size:10.5px;font-weight:800">5G</span><span class="batt"></span></span></div>
+  <div class="content" style="padding-bottom:86px">
+    <div class="pgal"><img src="img/fridge1.jpg">
+      <div class="top"><div class="ib"><svg class="i"><use href="#i-x"/></svg></div><div class="ib"><svg class="i"><use href="#i-heart"/></svg></div></div>
+      <div class="wbadge"><svg class="i"><use href="#i-shield"/></svg>ضمان 5 سنين</div></div>
+    <div class="pinfo">
+      <span class="br">توشيبا · موديل GR-RT559WE</span>
+      <h2>ثلاجة توشيبا 18 قدم نوفروست انفرتر سيلفر</h2>
+      <div class="meta"><span class="st"><svg class="i"><use href="#i-star"/></svg>4.8</span><span>132 تقييم</span><span>·</span><span>أُضيف للسلة 240 مرة</span></div>
+      <div class="price"><b>24,999</b><span style="font-size:12px;font-weight:700;opacity:.6">ج.م</span><s>26,999</s><span class="off">وفّر 7%</span></div>
+      <div class="specs"><span class="s">سعة 450 لتر</span><span class="s">انفرتر موفّر للكهرباء</span><span class="s">مقاوم للصدأ</span><span class="s">10 سنوات كومبروسر</span></div>
+    </div>
+    <div class="opt"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div class="tx"><b>التركيب والتشغيل</b><span>فني معتمد يوصّل ويشتغل الجهاز</span></div><span class="pp"><span dir="ltr">+250</span> ج.م</span></div>
+    <div class="dlv"><svg class="i"><use href="#i-truck"/></svg>يوصل الأربع 18 ديسمبر · القاهرة والجيزة</div>
+    <div style="margin:11px 18px 0;display:flex;gap:8px"><span class="pill" style="background:#F2F5F9;border:1px solid #E7ECF2">تقسيط لحد 12 شهر</span><span class="pill" style="background:#F2F5F9;border:1px solid #E7ECF2">استبدال خلال 14 يوم</span><span class="pill" style="background:#F2F5F9;border:1px solid #E7ECF2">فاتورة ضريبية</span></div>
+  </div>
+  <div class="pbar"><div class="sec"><svg class="i"><use href="#i-wa"/></svg></div><div class="cta main"><svg class="i" style="width:18px;height:18px"><use href="#i-cart"/></svg>أضف للسلة</div><div class="cta buy">اشترِ الآن</div></div>
+</div>
+</body></html>

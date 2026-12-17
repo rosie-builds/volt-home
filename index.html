@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>فولت هوم · VOLT HOME — أجهزة منزلية</title>
+    <meta name="description" content="فولت هوم: ثلاجات وغسالات وشاشات وتكييفات بأسعار مصرية، تركيب وتشغيل، وضمان الوكيل." />
+    <meta name="theme-color" content="#F8FAFC" />
+    <link rel="icon" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="فولت هوم" />
+    <script type="module" crossorigin src="/volt-home/assets/index-Ag8Q4CoN.js"></script>
+    <link rel="stylesheet" crossorigin href="/volt-home/assets/index-CCD_EO33.css">
+  <link rel="manifest" href="/volt-home/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/volt-home/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+    <script>
+      /* self-heal: if a stale service worker keeps the app from rendering, clear only THIS app's worker and caches, once per session */
+      setTimeout(function () {
+        try {
+          var root = document.getElementById('root')
+          if (!root || root.querySelector('.header')) return
+          if (sessionStorage.getItem('boot-heal')) return
+          sessionStorage.setItem('boot-heal', '1')
+          var base = location.pathname.replace(/[^/]*$/, '')
+          var origin = location.origin
+          var mine = function (scope) { return scope.indexOf(origin + base) === 0 }
+          var done = function () { location.reload() }
+          var clearCaches = function () {
+            if (!window.caches) return Promise.resolve()
+            return caches.keys().then(function (ks) {
+              var targets = ks.filter(function (k) { return k.indexOf(base) !== -1 })
+              return Promise.all(targets.map(function (k) { return caches.delete(k) }))
+            })
+          }
+          if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+            navigator.serviceWorker.getRegistrations().then(function (rs) {
+              return Promise.all(rs.filter(function (r) { return mine(r.scope) }).map(function (r) { return r.unregister() }))
+            }).then(clearCaches).then(done, done)
+          } else { clearCaches().then(done, done) }
+        } catch (e) { /* ignore */ }
+      }, 7000)
+    </script>
+  </body>
+</html>
